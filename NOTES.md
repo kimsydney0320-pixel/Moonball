@@ -3,7 +3,7 @@
 Context that lives in conversations and gets lost with them. Keep it short; update it when a
 decision is made or an open question is settled.
 
-Last updated: 2026-11-20
+Last updated: 2026-11-22
 
 ## Where things stand
 
@@ -20,6 +20,13 @@ returning players start seeing repeats.
 - **Difficulty tuning (Nov 19).** Broad, deep prompts are the standard for every day. Niche
   list questions and single-draft-class questions were deliberately removed. From day 3 of the
   rotation onward each day warms up with easy prompts and saves the hard ones for the end.
+- **Every tier is thrown from the place its name implies (Nov 22).** The six routes live in
+  `ROUTES` in the scene code: a checkdown flares out to the back beside you, a slant starts wide
+  and breaks in, an out route breaks to the boundary, the seam runs straight up the hashes, the
+  post gets width then breaks back, and the bomb is a go route caught in the end zone (d=50 to
+  d=60). Each route has a stem and a break, and the receiver runs both. Lateral values are scaled
+  down together on narrow screens so the break survives rather than the catch collapsing onto the
+  stem. The same file drives both games; the `NBA` flag picks the branch.
 - **The Hail Mary final play was added and then removed** on Nov 19. It is not coming back
   without a reason.
 - **Answers are obfuscated, not secured.** `data.js` is XOR-encoded with a key derived from each
